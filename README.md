@@ -1,1 +1,1 @@
-![Banner](https://your-image-url.com/banner.png) 
+![Banner](https://raw.githubusercontent.com/berryboyxz/berryboyxz/main/ACTUAL_FILENAME.png)
